@@ -37,9 +37,9 @@ stdenv.mkDerivation {
   src = fetchFromGitHub {
     owner = "SUSE";
     repo = "release-notes";
-    rev = "d87e65dec5f7bab6d53d9dafc6b40b315787ee68";
+    rev = "3bae1196c11eeb8f7fb4cdd57d078a1b3b2936f1";
     sparseCheckout = [ "scripts" ];
-    hash = "sha256-7O1DyJc88Dt9pBDsZ0P9KpTQ1Omy97MbtcEwX5XSjeY=";
+    hash = "sha256-wXMSUpUREGGC5y1jd4P8Qfv14Ydiqmo/qRb6mxCl7FI=";
   };
 
   nativeBuildInputs = [ makeWrapper ];
