@@ -29,7 +29,7 @@ let
 in
 stdenv.mkDerivation {
   pname = "susedoc-up";
-  version = "0-unstable-2024-06-28";
+  version = "0-unstable-2026-12-30";
 
   # Public mirror of gitlab.suse.de/susedoc/up (no VPN needed). Only the
   # scripts/ dir is checked out; the rest of the repo is large release-notes
@@ -37,9 +37,9 @@ stdenv.mkDerivation {
   src = fetchFromGitHub {
     owner = "SUSE";
     repo = "release-notes";
-    rev = "a5a6a3da46b7f581fe655b8f511e825d40f7b93f";
+    rev = "1c9c97ad558f47ee608873bafb82bf105c469486";
     sparseCheckout = [ "scripts" ];
-    hash = "sha256-sMNr2n3vnpcE8LnLWDus2VqS8SsxBt7d/K83z/MHc2M=";
+    hash = "sha256-cJnHLuisvQ4yOaUdyp6Z52I8FddnUJuLnX7BdzmSaSo=";
   };
 
   nativeBuildInputs = [ makeWrapper ];
